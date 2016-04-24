@@ -1,9 +1,11 @@
 ###**General**
-+ [[Build ProbeDroid]]
++ [[Prerequisite]]
++ [[ProbeDroid Installation]]
 
 ###**For Developer**
-+ [[Develop Your Own Tool]]
-+ [[Start Instrumentation]]
++ [[Development Kit Setup]]
++ [[Tool Creation]]
++ [[Tool Deployment]]
 
 ###**For Contributor**
-+ [[ProbeDroid Technical Intro]]
++ [[Technical Intro]]
