@@ -7,7 +7,8 @@
 
 + For Developer  
     + Development Kit Setup  
-    + Instrument Tool Creation  
+    + Tool Creation  
+    + Tool Deployment  
 
 + For Contributor  
     + Technical Intro  
