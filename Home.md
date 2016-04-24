@@ -1,8 +1,8 @@
 ###Welcome to ProbeDroid Wiki  
 
 + General  
-  + Prerequisites  
-  + ProbeDroid Installation  
+  + [Prerequisite](https://github.com/ZSShen/ProbeDroid/wiki/Prerequisite)   
+  + [ProbeDroid Installation](https://github.com/ZSShen/ProbeDroid/wiki/ProbeDroid-Installation)  
 
 + For Developer  
   + Development Kit Setup  
