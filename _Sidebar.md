@@ -1,11 +1,11 @@
-###**General**
+###**How to Use**
+  + [[Road Map]]
   + [[Prerequisite]]
-  + [[ProbeDroid Installation]]
+  + [[Source Building]]
+    + [[Compile Engine]]
+    + [[Make Your Tool]]
+  + [[App Hacking]]
+    + [[Deploy to Device]]
+    + [[Start Instrument]]
 
-###**For Developer**
-  + [[Development Kit Setup]]
-  + [[Tool Creation]]
-  + [[Tool Deployment]]
-
-###**For Contributor**
-  + [[Technical Intro]]
+###**How to Contribute**
