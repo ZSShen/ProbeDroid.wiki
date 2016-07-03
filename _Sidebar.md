@@ -1,10 +1,10 @@
 ###**How to Use**
   + [[Road Map]]
   + [[Prerequisite]]
-  + [[Source Building]]
+  + Source Building
     + [[Compile Engine]]
     + [[Make Your Tool]]
-  + [[App Hacking]]
+  + App Hacking
     + [[Deploy to Device]]
     + [[Start Instrument]]
 
