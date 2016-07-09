@@ -7,7 +7,7 @@ List down the fundamental development kit to build the ProbeDroid engine and the
 + [[Compile Engine]] illustrates how to compile the ProbeDroid engine.  
 + [[Make Your Tool]] shows how to prepare users' custom instrumentation tool.  
 
-### **App Hacking**  
+### **Play and Hack**  
 + [[Deploy to Device]] specifies the steps to migrate engine and tool to the experiment device.  
 + [[Start Instrument]] describes the commands to launch app analysis.  
 
