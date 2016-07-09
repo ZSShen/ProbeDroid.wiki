@@ -4,7 +4,7 @@
   + Source Building
     + [[Compile Engine]]
     + [[Make Your Tool]]
-  + App Hacking
+  + Play and Hack
     + [[Deploy to Device]]
     + [[Start Instrument]]
 
