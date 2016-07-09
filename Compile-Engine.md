@@ -4,7 +4,7 @@ The ProbeDroid engine is composed of the launcher and the core library:
 + launcher --- Inject the core library and the custom instrumentation tool into the newly started target app.  
 + core library --- Hook the designated Java methods and process the instrumentation task crafted by user.  
 
-**We can compile them with the build script**:  
+**This python script can help us complete the build process**:  
 ```sh
 $ python auto.py --install
 ```
