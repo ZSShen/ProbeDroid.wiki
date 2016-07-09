@@ -1,3 +1,8 @@
+## **Basics**
++ JDK version >= 7
++ JRE version >= 7
++ Python version >= 2.6
+
 ## **Android SDK**
 [Android Studio Download Link]
 
