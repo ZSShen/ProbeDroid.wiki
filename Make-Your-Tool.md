@@ -1,3 +1,6 @@
+
+We need to prepare the instrumentation tool to start hacking. For this, cloning the sample tools from the repository can fulfill some basic functionalities. But it is recommended that we code our own tools to fit different analysis objective.  
+
 ### **Get Sample Tool**
 
 
