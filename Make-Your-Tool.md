@@ -21,12 +21,16 @@ We should create a new Android Studio project to build our own instrumentation t
 
 + Import the ProbeDroid API jar.  
   Suppose our project path is `PATH_WORKSPACE/MyProject`.  
-  + Copy `ProbeDroid.jar` into `PATH_WORKSPACE/MyProject/app/libs`.  
+  + Copy `ProbeDroid.jar` to `PATH_WORKSPACE/MyProject/app/libs`.  
   + Back to Android Studio and switch to the `Project Files` panel. The jar can be seen in `app/app/libs/ProbeDroid.jar` directory.  
   + Right click `ProbeDroid.jar` and select `Add as Library`.  
 
 + Start to code your own tool.  
-  Now we can refer to the [javadoc] for API usage. Also, you can check out the sample tool as the example. 
+  Now we can refer to the [javadoc] for API usage. Also, you can check out the sample tool as the example.  
 
++ Build the instrumentation APK.  
+  + Refer to the upper toolbar and select `Build -> Generated Signed APK...` to build APK.  
+
+Now we finish the work to create our own instrumentation tool.  
 
 [javadoc]:http://zsshen.github.io/ProbeDroid/doc/reference/packages.html
