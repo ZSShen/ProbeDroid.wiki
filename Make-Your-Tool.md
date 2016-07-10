@@ -26,5 +26,7 @@ We should create a new Android Studio project to build our own instrumentation t
   + Right click `ProbeDroid.jar` and select `Add as Library`.  
 
 + Start to code your own tool.  
-  Now we can refer to the java doc for API usage. Also, you can check out the sample tool as the example. 
+  Now we can refer to the [javadoc] for API usage. Also, you can check out the sample tool as the example. 
 
+
+[javadoc]:http://zsshen.github.io/ProbeDroid/doc/reference/packages.html
