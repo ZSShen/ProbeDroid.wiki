@@ -1,7 +1,8 @@
 
-We need to prepare the instrumentation tool to start hacking. For this, the sample tools introduced in the repository can fulfill some basic functionalities. But it is recommended that we code our own tools to fit different analysis objective.  
+We need to prepare the instrumentation tool to start hacking. For this, the sample tools introduced in the [ProbeDroidTool] repository can fulfill some basic functionalities. But it is recommended that we code our own tools to fit different analysis objective.  
 
 ### **Get Sample Tool**
+Refer to the [ProbeDroidTool] repository to get sample source code or the built APK for direct experiment.  
 
 
 ### **Make Custom Tool**
@@ -36,4 +37,5 @@ We should create a new Android Studio project to build our own instrumentation t
 
 Now we finish the work to create our own instrumentation tool.  
 
+[ProbeDroidTool]:https://github.com/ZSShen/ProbeDroidTool
 [javadoc]:http://zsshen.github.io/ProbeDroid/doc/reference/packages.html
