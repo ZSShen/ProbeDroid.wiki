@@ -16,11 +16,11 @@ Let's turn on the target device for experiment. After boot up, we need to migrat
 
 **This python script can help us complete the migration process**  
 ```sh
-$ python auto.py --deploy --arch=ARCH --work=PATH_IN_DEVICE
+$ python auto.py --deploy --arch=ARCH --path=PATH_IN_DEVICE
 
   --arch  ARCH  (The target device architecture. Please specify arm or x86.)
-  --work  PATH_IN_DEVICE  (The working directory to store our binary. /data/local/tmp for example.)
+  --path  PATH_IN_DEVICE  (The working directory to store our binary. /data/local/tmp for example.)
 
-  python auto.py --deploy --arch=arm --work=/data/local/tmp  
+  python auto.py --deploy --arch=arm --path=/data/local/tmp  
 ```
 
