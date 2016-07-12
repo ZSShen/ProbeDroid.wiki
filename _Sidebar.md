@@ -5,6 +5,7 @@
     + [[Compile Engine]]
     + [[Make Your Tool]]
   + Play and Hack
+    + [[Prepare Device]]
     + [[Deploy to Device]]
     + [[Start Instrument]]
 
